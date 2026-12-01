@@ -38,4 +38,5 @@ a { color: inherit; text-decoration: none; }
 .tab:hover { border-color: #9A5515; color: #9A5515; }
 .tab-on { background: #15181A; color: #F4F3EF; border-color: #15181A; }
 .tab-on:hover { color: #F4F3EF; border-color: #15181A; }
-@media(max-width:760px) { .nav-links { display: none; } }
+.nav-hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin: -8px; }
+@media(max-width:760px) { .nav-links { display: none; } .nav-cta { display: none; } .nav-hamburger { display: flex; } .reg-strip { grid-template-columns: 1fr 1fr !important; } .reg-strip > div { padding: 20px 0 !important; } }

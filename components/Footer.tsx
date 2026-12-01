@@ -49,7 +49,7 @@ export default function Footer() {
           color: "#8F9498",
         }}
       >
-        <span>Framing Custom Homes · L.B.N. 83606-6233 · GST 83606-6233-RT0001 · WSIB 5248139</span>
+        <span style={{ overflowWrap: "break-word" }}>Framing Custom Homes · L.B.N. 83606-6233 · GST 83606-6233-RT0001 · WSIB 5248139</span>
         <span>© 2026 Memory Homes</span>
       </div>
     </footer>

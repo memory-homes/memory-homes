@@ -129,32 +129,32 @@ export default function Home() {
           style={{ borderTop: "1px solid #D9D8D2", borderBottom: "1px solid #D9D8D2" }}
         >
           <div
-            className="wrap"
+            className="wrap reg-strip"
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit,minmax(min(240px,100%),1fr))",
             }}
           >
             <div
-              style={{ padding: "28px 24px 28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
+              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
             >
               <span className="mono">Based in</span>
               <span style={{ fontWeight: 600, fontSize: "18px" }}>Pickering, Ontario</span>
             </div>
             <div
-              style={{ padding: "28px 24px", display: "flex", flexDirection: "column", gap: "8px" }}
+              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
             >
               <span className="mono">Business no. (L.B.N.)</span>
               <span style={{ fontWeight: 600, fontSize: "18px" }}>83606-6233</span>
             </div>
             <div
-              style={{ padding: "28px 24px", display: "flex", flexDirection: "column", gap: "8px" }}
+              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
             >
               <span className="mono">GST</span>
               <span style={{ fontWeight: 600, fontSize: "18px" }}>83606-6233-RT0001</span>
             </div>
             <div
-              style={{ padding: "28px 0 28px 24px", display: "flex", flexDirection: "column", gap: "8px" }}
+              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
             >
               <span className="mono">WSIB</span>
               <span style={{ fontWeight: 600, fontSize: "18px" }}>5248139</span>
