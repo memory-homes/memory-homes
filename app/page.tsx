@@ -132,9 +132,15 @@ export default function Home() {
             className="wrap reg-strip"
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit,minmax(min(240px,100%),1fr))",
+              gridTemplateColumns: "repeat(5,1fr)",
             }}
           >
+            <div
+              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
+            >
+              <span className="mono">In business since</span>
+              <span style={{ fontWeight: 600, fontSize: "18px" }}>2005</span>
+            </div>
             <div
               style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
             >
@@ -191,7 +197,8 @@ export default function Home() {
             >
               <p style={{ margin: 0 }}>
                 At Memory Homes, we specialize in residential wood framing, delivering quality
-                craftsmanship, precision, and structural reliability for every project.
+                craftsmanship, precision, and structural reliability for every project. We&apos;ve
+                been serving homeowners and builders since 2005.
               </p>
               <p style={{ margin: 0 }}>
                 With expertise in custom home construction, foundations, and excavation, we are

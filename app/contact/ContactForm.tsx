@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, FormEvent, ChangeEvent, useEffect } from "react";
+import { IoLogoWhatsapp } from "react-icons/io";
 
 type FileEntry = { file: File; preview: string | null };
 
@@ -226,7 +227,16 @@ export default function ContactForm() {
           {loading ? "Sending…" : "Send request"}
         </button>
         <span style={{ fontSize: "14px", color: "#4F5458" }}>
-          Prefer to talk? Call (905) 706-5175.
+          Prefer to talk? Call (905) 706-5175, or{" "}
+          <a
+            href="https://wa.me/19057065175"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ display: "inline-flex", alignItems: "center", gap: "5px", color: "#2d7a3a", fontWeight: 600 }}
+          >
+            <IoLogoWhatsapp size={17} />
+            send a message on WhatsApp
+          </a>
         </span>
       </div>
     </form>
