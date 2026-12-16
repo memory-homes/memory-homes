@@ -295,7 +295,6 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
             <span style={{ color: "#F4F3EF", fontWeight: 700, fontSize: "18px" }}>
               Memory Homes
             </span>
-            <span>WSIB 5248139</span>
           </div>
           <div
             style={{ display: "flex", flexWrap: "wrap", gap: "8px 28px", alignItems: "flex-start" }}

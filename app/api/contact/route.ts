@@ -12,8 +12,8 @@ export async function POST(req: NextRequest) {
   }
 
   const { error } = await resend.emails.send({
-    from: "Memory Homes <onboarding@resend.dev>",
-    to: ["lilyybenitezz@gmail.com", "memoryhomes@outlook.com"],
+    from: "Memory Homes <contact@memory-homes.ca>",
+    to: ["memoryhomes@outlook.com"],
     replyTo: email,
     subject: `New quote request from ${name}`,
     attachments: attachments?.length

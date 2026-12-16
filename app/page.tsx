@@ -132,7 +132,7 @@ export default function Home() {
             className="wrap reg-strip"
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(5,1fr)",
+              gridTemplateColumns: "repeat(2,1fr)",
             }}
           >
             <div
@@ -146,24 +146,6 @@ export default function Home() {
             >
               <span className="mono">Based in</span>
               <span style={{ fontWeight: 600, fontSize: "18px" }}>Pickering, Ontario</span>
-            </div>
-            <div
-              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
-            >
-              <span className="mono">Business no. (L.B.N.)</span>
-              <span style={{ fontWeight: 600, fontSize: "18px" }}>83606-6233</span>
-            </div>
-            <div
-              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
-            >
-              <span className="mono">GST</span>
-              <span style={{ fontWeight: 600, fontSize: "18px" }}>83606-6233-RT0001</span>
-            </div>
-            <div
-              style={{ padding: "28px 0", display: "flex", flexDirection: "column", gap: "8px" }}
-            >
-              <span className="mono">WSIB</span>
-              <span style={{ fontWeight: 600, fontSize: "18px" }}>5248139</span>
             </div>
           </div>
         </section>

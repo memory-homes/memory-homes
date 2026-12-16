@@ -129,7 +129,7 @@ export default function CareersPage() {
                 },
                 {
                   title: "Safety & training",
-                  body: "WSIB coverage, safety gear provided, and on-site training for new hires.",
+                  body: "Safety gear provided and on-site training for new hires.",
                 },
                 {
                   title: "Steady work",
@@ -214,7 +214,6 @@ export default function CareersPage() {
             <span style={{ color: "#F4F3EF", fontWeight: 700, fontSize: "18px" }}>
               Memory Homes
             </span>
-            <span>WSIB 5248139</span>
           </div>
           <div
             style={{ display: "flex", flexWrap: "wrap", gap: "8px 28px", alignItems: "flex-start" }}
